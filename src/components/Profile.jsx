@@ -10,7 +10,7 @@ function Profile() {
       <img className="profile__logo" src={soccerBall} alt="Soccer ball" />
       <h1 className="profile__title">Student Profile</h1>
       <p className="profile__intro">
-        This custom component mirrors App.jsx structure and uses local styling.
+        Hello my name is Eddie Fuller. 
       </p>
       <div className="profile__counter">
         <span className="profile__count">Clicks: {count}</span>
